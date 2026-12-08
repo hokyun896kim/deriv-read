@@ -1,12 +1,12 @@
 {
-  "updated_kst": "2026-12-08 05:54",
+  "updated_kst": "2026-12-08 16:44",
   "errors": [
     "KR-Naver: AttributeError"
   ],
-  "vix": 23.47,
-  "vix_chg_pct": 8.31,
-  "vix9d": 25.63,
-  "vix9d_chg_pct": 13.66,
-  "spx": 7219.46,
-  "spx_chg_pct": -1.06
+  "vix": 23.26,
+  "vix_chg_pct": 7.34,
+  "vix9d": 25.38,
+  "vix9d_chg_pct": 12.55,
+  "spx": 7222.54,
+  "spx_chg_pct": -1.02
 }
